@@ -1,6 +1,6 @@
 ### Welcome to SWVA Technologies!
 
-##### A d/acc focused company
+##### An organization riding d/acc into the future
 
 ---
 
